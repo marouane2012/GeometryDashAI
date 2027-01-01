@@ -1,0 +1,1 @@
+tick,t_offset_s,action,state,mode,attempts,pct,why,latency_ms,capture_ms,in_tokens,out_tokens,parsed,touch_latency_ms,flash

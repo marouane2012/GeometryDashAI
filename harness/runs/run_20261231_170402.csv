@@ -1,0 +1,4 @@
+tick,t_offset_s,action,state,mode,attempts,pct,why,latency_ms,capture_ms,in_tokens,out_tokens,parsed,touch_latency_ms,flash,planned,error
+0,0.09,release,unknown,?,0,,parse-fail (repeating last action),8966.9,3154.5,2628,24,False,0.0,0,False,parse-fail
+1,12.21,release,unknown,?,0,,parse-fail (repeating last action),1844.0,2351.6,2630,24,False,0.0,0,False,parse-fail
+2,16.41,release,unknown,?,0,,parse-fail (repeating last action),6271.5,2430.0,2630,24,False,0.0,0,False,parse-fail

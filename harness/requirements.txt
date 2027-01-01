@@ -1,0 +1,9 @@
+# Runtime dependencies for the GD harness (CLI + GUI).
+# Tkinter ships with python.org installers on Windows/macOS; on Linux install
+# the system package `python3-tk`.
+requests>=2.28
+Pillow>=9.5
+
+# Optional: progress-bar OCR (--ocr / "OCR progress" checkbox)
+# pytesseract
+# and the system package `tesseract-ocr`

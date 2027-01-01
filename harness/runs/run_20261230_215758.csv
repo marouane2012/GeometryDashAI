@@ -1,0 +1,6 @@
+tick,t_offset_s,action,state,mode,attempts,pct,why,latency_ms,capture_ms,in_tokens,out_tokens,parsed,touch_latency_ms,flash
+0,0.0,hold,playing,?,0,,,9000.9,2680.9,428,19,True,120.5,0
+1,11.8,hold,playing,?,0,,,7155.6,2618.7,429,19,True,120.5,0
+2,21.58,hold,playing,?,0,,,7043.7,2178.4,429,19,True,120.5,0
+3,30.81,hold,playing,?,0,,,7488.4,2986.1,429,19,True,120.5,0
+4,41.28,release,dead,?,0,,,7279.8,2768.3,429,19,True,120.5,0
